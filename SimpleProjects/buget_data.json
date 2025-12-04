@@ -1,0 +1,13 @@
+{
+    "initial_budget": 10000.0,
+    "expenses": [
+        {
+            "description": "100",
+            "amount": 100.0
+        },
+        {
+            "description": "school",
+            "amount": 56.0
+        }
+    ]
+}
